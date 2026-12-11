@@ -1,4 +1,3 @@
-// EmailJS (public key is safe to expose, restrict the domain in your EmailJS dashboard)
 if (window.emailjs) emailjs.init("-nl6NdE5lpu3f4hKu");
 
 function sendEmail() {
